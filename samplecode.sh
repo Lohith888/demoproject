@@ -1,1 +1,1 @@
- echo "Welcome to samplecode"
+"Added index page"
